@@ -10,6 +10,8 @@
 
 **Live dashboard: <https://weather-forecast-neon-iota.vercel.app>**
 
+![Weather Forecast Console dashboard: headline, 0.27 °C RMSE of the best model, 211 countries scored and the 30-day holdout](docs/screenshots/dashboard.png)
+
 > **Fresh clone, no dataset needed.** The test suite and the dashboard both run as they are; the
 > dashboard's data is committed as JSON. Anything that retrains a model needs the source CSV,
 > which is not in this repository. See [The dataset](#the-dataset). External services: none for
